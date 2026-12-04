@@ -65,7 +65,7 @@ _Features listed above describe the intended MVP. Keep only the features that ar
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/Shreya-Variya/RealityCheck-AI.git
 cd RealityCheck-AI
 ```
 
