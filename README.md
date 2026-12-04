@@ -1,5 +1,3 @@
-# RealityCheck-AI
-
 # RealityCheck AI 🔍
 
 ### Find Website Problems Before Your Users Do
