@@ -5,8 +5,8 @@ RealityCheck AI is a browser-powered website quality dashboard. It checks a page
 ## Project links
 
 - [GitHub repository](https://github.com/Shreya-Variya/RealityCheck-AI)
-- Live dashboard — add your Netlify URL after deployment
-- API — add your Render URL after deployment
+- Live dashboard — https://realitycheck-ai-wd.netlify.app/
+- API — https://realitycheck-ai-qsdp.onrender.com/
 
 The public deployment and its end-to-end workflow have not been verified in this repository.
 
@@ -64,13 +64,13 @@ Open [http://localhost:5173](http://localhost:5173). The API defaults to `http:/
 
 Use `server/.env.example` and `client/.env.example` as templates for local environment files.
 
-| Variable | Purpose |
-| --- | --- |
-| `PORT` | API listening port, default 5000 |
-| `CLIENT_ORIGIN` | Dashboard origin, default `http://localhost:5173` |
-| `VITE_API_URL` | API base URL used by the frontend build |
-| `OPENAI_API_KEY` | Optional server-side OpenAI key |
-| `OPENAI_MODEL` | Optional model override |
+| Variable         | Purpose                                           |
+| ---------------- | ------------------------------------------------- |
+| `PORT`           | API listening port, default 5000                  |
+| `CLIENT_ORIGIN`  | Dashboard origin, default `http://localhost:5173` |
+| `VITE_API_URL`   | API base URL used by the frontend build           |
+| `OPENAI_API_KEY` | Optional server-side OpenAI key                   |
+| `OPENAI_MODEL`   | Optional model override                           |
 
 Without an API key, recommendations use predefined rules. Provider failures also fall back to rules. AI requests may incur usage charges. Keep local environment files out of Git.
 
